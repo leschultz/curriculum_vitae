@@ -60,6 +60,8 @@
 \renewcommand*{\mkbibnamegiven}[1]{\ifdefstring{\namepartfamily}{Schultz}{\mkbibbold{#1}}{#1}}
 \DeclareFieldFormat[article,unpublished,online,inproceedings]{title}{%
     \iffieldundef{doi}{#1}{\href{https://doi.org/\thefield{doi}}{#1}}}
+\DeclareFieldFormat[misc]{title}{%
+    \iffieldundef{doi}{\iffieldundef{url}{#1}{\href{\thefield{url}}{#1}}}{\href{https://doi.org/\thefield{doi}}{#1}}}
 \renewbibmacro{in:}{\ifentrytype{article}{}{\printtext{\bibstring{in}\intitlepunct}}}
 \renewbibmacro*{volume+number+eid}{%
     \printfield{volume}%

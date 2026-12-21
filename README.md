@@ -61,6 +61,8 @@ The script also works from another directory when invoked with its full path.
 - Public preprints: `@online`, with arXiv DOI, `eprint`, and `eprinttype`.
 - Published conference papers: `@inproceedings`, with `booktitle` and DOI.
 - Presentations/posters: `@misc`, with `howpublished`, location, and a descriptive `note`.
+- CV-only meeting abstracts and archived research outputs: `@misc` with `howpublished` and DOI. These are excluded from the website publication export.
+- Refresh the journal counts and dated Google Scholar metrics in `sections/publications.tex` when updating the publication list.
 - Preserve published author order and name variants. Separate multiple initials
   with spaces (`L. E.`) so Biber keeps every initial.
 - Bibliography keys are stable identifiers; a key's year need not match the final
@@ -127,5 +129,7 @@ entries change. The PDF filename is the public link used by the website.
 
 The original CV template was by Timmy Chan and adapted by Lane E. Schultz.
 Publication dates, article identifiers, and page ranges were reconciled with
-Crossref/publisher records in October 2026. The two ongoing manuscripts, workshop
+Crossref/publisher records in October 2026. The Mo–S article, ECS abstracts,
+archived research outputs, and Purdue symposium record were added or updated
+in December 2026. The original manuscript details, workshop
 participation, volunteer role, and committee membership were supplied by Lane.
